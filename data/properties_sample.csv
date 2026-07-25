@@ -1,0 +1,96 @@
+property_id,name,size,bedrooms,commission_rate,base_cleaning_cost,whatsapp_staff_group_id,owner_name,owner_email
+RFC-001,Rent for Comfort — Apartment #1,apartment,2,0.18,25000,+221770000001,Owner 1,owner1@example.com
+RFC-002,Rent for Comfort — Large House #2,large_house,4,0.2,45000,+221770000002,Owner 2,owner2@example.com
+RFC-003,Rent for Comfort — Studio #3,studio,0,0.15,15000,+221770000003,Owner 3,owner3@example.com
+RFC-004,Rent for Comfort — Apartment #4,apartment,2,0.18,25000,+221770000004,Owner 4,owner4@example.com
+RFC-005,Rent for Comfort — Large House #5,large_house,4,0.2,45000,+221770000005,Owner 5,owner5@example.com
+RFC-006,Rent for Comfort — Studio #6,studio,0,0.15,15000,+221770000006,Owner 6,owner6@example.com
+RFC-007,Rent for Comfort — Apartment #7,apartment,2,0.18,25000,+221770000007,Owner 7,owner7@example.com
+RFC-008,Rent for Comfort — Large House #8,large_house,4,0.2,45000,+221770000008,Owner 8,owner8@example.com
+RFC-009,Rent for Comfort — Studio #9,studio,0,0.15,15000,+221770000009,Owner 9,owner9@example.com
+RFC-010,Rent for Comfort — Apartment #10,apartment,2,0.18,25000,+221770000010,Owner 10,owner10@example.com
+RFC-011,Rent for Comfort — Large House #11,large_house,4,0.2,45000,+221770000011,Owner 11,owner11@example.com
+RFC-012,Rent for Comfort — Studio #12,studio,0,0.15,15000,+221770000012,Owner 12,owner12@example.com
+RFC-013,Rent for Comfort — Apartment #13,apartment,2,0.18,25000,+221770000013,Owner 13,owner13@example.com
+RFC-014,Rent for Comfort — Large House #14,large_house,4,0.2,45000,+221770000014,Owner 14,owner14@example.com
+RFC-015,Rent for Comfort — Studio #15,studio,0,0.15,15000,+221770000015,Owner 15,owner15@example.com
+RFC-016,Rent for Comfort — Apartment #16,apartment,2,0.18,25000,+221770000016,Owner 16,owner16@example.com
+RFC-017,Rent for Comfort — Large House #17,large_house,4,0.2,45000,+221770000017,Owner 17,owner17@example.com
+RFC-018,Rent for Comfort — Studio #18,studio,0,0.15,15000,+221770000018,Owner 18,owner18@example.com
+RFC-019,Rent for Comfort — Apartment #19,apartment,2,0.18,25000,+221770000019,Owner 19,owner19@example.com
+RFC-020,Rent for Comfort — Large House #20,large_house,4,0.2,45000,+221770000020,Owner 20,owner20@example.com
+RFC-021,Rent for Comfort — Studio #21,studio,0,0.15,15000,+221770000021,Owner 21,owner21@example.com
+RFC-022,Rent for Comfort — Apartment #22,apartment,2,0.18,25000,+221770000022,Owner 22,owner22@example.com
+RFC-023,Rent for Comfort — Large House #23,large_house,4,0.2,45000,+221770000023,Owner 23,owner23@example.com
+RFC-024,Rent for Comfort — Studio #24,studio,0,0.15,15000,+221770000024,Owner 24,owner24@example.com
+RFC-025,Rent for Comfort — Apartment #25,apartment,2,0.18,25000,+221770000025,Owner 25,owner25@example.com
+RFC-026,Rent for Comfort — Large House #26,large_house,4,0.2,45000,+221770000026,Owner 26,owner26@example.com
+RFC-027,Rent for Comfort — Studio #27,studio,0,0.15,15000,+221770000027,Owner 27,owner27@example.com
+RFC-028,Rent for Comfort — Apartment #28,apartment,2,0.18,25000,+221770000028,Owner 28,owner28@example.com
+RFC-029,Rent for Comfort — Large House #29,large_house,4,0.2,45000,+221770000029,Owner 29,owner29@example.com
+RFC-030,Rent for Comfort — Studio #30,studio,0,0.15,15000,+221770000030,Owner 30,owner30@example.com
+RFC-031,Rent for Comfort — Apartment #31,apartment,2,0.18,25000,+221770000031,Owner 31,owner31@example.com
+RFC-032,Rent for Comfort — Large House #32,large_house,4,0.2,45000,+221770000032,Owner 32,owner32@example.com
+RFC-033,Rent for Comfort — Studio #33,studio,0,0.15,15000,+221770000033,Owner 33,owner33@example.com
+RFC-034,Rent for Comfort — Apartment #34,apartment,2,0.18,25000,+221770000034,Owner 34,owner34@example.com
+RFC-035,Rent for Comfort — Large House #35,large_house,4,0.2,45000,+221770000035,Owner 35,owner35@example.com
+RFC-036,Rent for Comfort — Studio #36,studio,0,0.15,15000,+221770000036,Owner 36,owner36@example.com
+RFC-037,Rent for Comfort — Apartment #37,apartment,2,0.18,25000,+221770000037,Owner 37,owner37@example.com
+RFC-038,Rent for Comfort — Large House #38,large_house,4,0.2,45000,+221770000038,Owner 38,owner38@example.com
+RFC-039,Rent for Comfort — Studio #39,studio,0,0.15,15000,+221770000039,Owner 39,owner39@example.com
+RFC-040,Rent for Comfort — Apartment #40,apartment,2,0.18,25000,+221770000040,Owner 40,owner40@example.com
+RFC-041,Rent for Comfort — Large House #41,large_house,4,0.2,45000,+221770000041,Owner 41,owner41@example.com
+RFC-042,Rent for Comfort — Studio #42,studio,0,0.15,15000,+221770000042,Owner 42,owner42@example.com
+RFC-043,Rent for Comfort — Apartment #43,apartment,2,0.18,25000,+221770000043,Owner 43,owner43@example.com
+RFC-044,Rent for Comfort — Large House #44,large_house,4,0.2,45000,+221770000044,Owner 44,owner44@example.com
+RFC-045,Rent for Comfort — Studio #45,studio,0,0.15,15000,+221770000045,Owner 45,owner45@example.com
+RFC-046,Rent for Comfort — Apartment #46,apartment,2,0.18,25000,+221770000046,Owner 46,owner46@example.com
+RFC-047,Rent for Comfort — Large House #47,large_house,4,0.2,45000,+221770000047,Owner 47,owner47@example.com
+RFC-048,Rent for Comfort — Studio #48,studio,0,0.15,15000,+221770000048,Owner 48,owner48@example.com
+RFC-049,Rent for Comfort — Apartment #49,apartment,2,0.18,25000,+221770000049,Owner 49,owner49@example.com
+RFC-050,Rent for Comfort — Large House #50,large_house,4,0.2,45000,+221770000050,Owner 50,owner50@example.com
+RFC-051,Rent for Comfort — Studio #51,studio,0,0.15,15000,+221770000051,Owner 51,owner51@example.com
+RFC-052,Rent for Comfort — Apartment #52,apartment,2,0.18,25000,+221770000052,Owner 52,owner52@example.com
+RFC-053,Rent for Comfort — Large House #53,large_house,4,0.2,45000,+221770000053,Owner 53,owner53@example.com
+RFC-054,Rent for Comfort — Studio #54,studio,0,0.15,15000,+221770000054,Owner 54,owner54@example.com
+RFC-055,Rent for Comfort — Apartment #55,apartment,2,0.18,25000,+221770000055,Owner 55,owner55@example.com
+RFC-056,Rent for Comfort — Large House #56,large_house,4,0.2,45000,+221770000056,Owner 56,owner56@example.com
+RFC-057,Rent for Comfort — Studio #57,studio,0,0.15,15000,+221770000057,Owner 57,owner57@example.com
+RFC-058,Rent for Comfort — Apartment #58,apartment,2,0.18,25000,+221770000058,Owner 58,owner58@example.com
+RFC-059,Rent for Comfort — Large House #59,large_house,4,0.2,45000,+221770000059,Owner 59,owner59@example.com
+RFC-060,Rent for Comfort — Studio #60,studio,0,0.15,15000,+221770000060,Owner 60,owner60@example.com
+RFC-061,Rent for Comfort — Apartment #61,apartment,2,0.18,25000,+221770000061,Owner 61,owner61@example.com
+RFC-062,Rent for Comfort — Large House #62,large_house,4,0.2,45000,+221770000062,Owner 62,owner62@example.com
+RFC-063,Rent for Comfort — Studio #63,studio,0,0.15,15000,+221770000063,Owner 63,owner63@example.com
+RFC-064,Rent for Comfort — Apartment #64,apartment,2,0.18,25000,+221770000064,Owner 64,owner64@example.com
+RFC-065,Rent for Comfort — Large House #65,large_house,4,0.2,45000,+221770000065,Owner 65,owner65@example.com
+RFC-066,Rent for Comfort — Studio #66,studio,0,0.15,15000,+221770000066,Owner 66,owner66@example.com
+RFC-067,Rent for Comfort — Apartment #67,apartment,2,0.18,25000,+221770000067,Owner 67,owner67@example.com
+RFC-068,Rent for Comfort — Large House #68,large_house,4,0.2,45000,+221770000068,Owner 68,owner68@example.com
+RFC-069,Rent for Comfort — Studio #69,studio,0,0.15,15000,+221770000069,Owner 69,owner69@example.com
+RFC-070,Rent for Comfort — Apartment #70,apartment,2,0.18,25000,+221770000070,Owner 70,owner70@example.com
+RFC-071,Rent for Comfort — Large House #71,large_house,4,0.2,45000,+221770000071,Owner 71,owner71@example.com
+RFC-072,Rent for Comfort — Studio #72,studio,0,0.15,15000,+221770000072,Owner 72,owner72@example.com
+RFC-073,Rent for Comfort — Apartment #73,apartment,2,0.18,25000,+221770000073,Owner 73,owner73@example.com
+RFC-074,Rent for Comfort — Large House #74,large_house,4,0.2,45000,+221770000074,Owner 74,owner74@example.com
+RFC-075,Rent for Comfort — Studio #75,studio,0,0.15,15000,+221770000075,Owner 75,owner75@example.com
+RFC-076,Rent for Comfort — Apartment #76,apartment,2,0.18,25000,+221770000076,Owner 76,owner76@example.com
+RFC-077,Rent for Comfort — Large House #77,large_house,4,0.2,45000,+221770000077,Owner 77,owner77@example.com
+RFC-078,Rent for Comfort — Studio #78,studio,0,0.15,15000,+221770000078,Owner 78,owner78@example.com
+RFC-079,Rent for Comfort — Apartment #79,apartment,2,0.18,25000,+221770000079,Owner 79,owner79@example.com
+RFC-080,Rent for Comfort — Large House #80,large_house,4,0.2,45000,+221770000080,Owner 80,owner80@example.com
+RFC-081,Rent for Comfort — Studio #81,studio,0,0.15,15000,+221770000081,Owner 81,owner81@example.com
+RFC-082,Rent for Comfort — Apartment #82,apartment,2,0.18,25000,+221770000082,Owner 82,owner82@example.com
+RFC-083,Rent for Comfort — Large House #83,large_house,4,0.2,45000,+221770000083,Owner 83,owner83@example.com
+RFC-084,Rent for Comfort — Studio #84,studio,0,0.15,15000,+221770000084,Owner 84,owner84@example.com
+RFC-085,Rent for Comfort — Apartment #85,apartment,2,0.18,25000,+221770000085,Owner 85,owner85@example.com
+RFC-086,Rent for Comfort — Large House #86,large_house,4,0.2,45000,+221770000086,Owner 86,owner86@example.com
+RFC-087,Rent for Comfort — Studio #87,studio,0,0.15,15000,+221770000087,Owner 87,owner87@example.com
+RFC-088,Rent for Comfort — Apartment #88,apartment,2,0.18,25000,+221770000088,Owner 88,owner88@example.com
+RFC-089,Rent for Comfort — Large House #89,large_house,4,0.2,45000,+221770000089,Owner 89,owner89@example.com
+RFC-090,Rent for Comfort — Studio #90,studio,0,0.15,15000,+221770000090,Owner 90,owner90@example.com
+RFC-091,Rent for Comfort — Apartment #91,apartment,2,0.18,25000,+221770000091,Owner 91,owner91@example.com
+RFC-092,Rent for Comfort — Large House #92,large_house,4,0.2,45000,+221770000092,Owner 92,owner92@example.com
+RFC-093,Rent for Comfort — Studio #93,studio,0,0.15,15000,+221770000093,Owner 93,owner93@example.com
+RFC-094,Rent for Comfort — Apartment #94,apartment,2,0.18,25000,+221770000094,Owner 94,owner94@example.com
+RFC-095,Rent for Comfort — Large House #95,large_house,4,0.2,45000,+221770000095,Owner 95,owner95@example.com
