@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/MrBoyard7/rental-ops-automation-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/MrBoyard7/rental-ops-automation-agent/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/MrBoyard7/rental-ops-automation-agent/branch/main/graph/badge.svg)](https://codecov.io/gh/MrBoyard7/rental-ops-automation-agent)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![FastAPI](https://img.shields.io/badge/built%20with-FastAPI-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -23,6 +22,7 @@ for production use.
 
 A property management company running 95 listings currently coordinates,
 by hand:
+
 - The calendar of each listing across 2+ platforms (Airbnb, Booking.com)
 - Direct bookings negotiated over WhatsApp
 - Cleaning scheduling after every check-out, with the right checklist
@@ -52,12 +52,12 @@ flowchart LR
 Detailed diagram, design decisions and known limitations:
 [`docs/architecture.md`](docs/architecture.md).
 
-| Module | Role |
-|---|---|
-| `src/ical_sync` | Fetches Airbnb/Booking iCal feeds, creates/updates Google Calendar events, automatically color-coded by property size |
-| `src/booking_intake` | FastAPI webhook that receives the direct booking form submission and blocks the dates in Calendar |
-| `src/cleaning_dispatch` | Daily job: detects the day's check-outs, sends the right cleaning checklist to the property's WhatsApp group |
-| `src/financial_reporting` | Computes the management commission and cleaning cost, writes one row per reservation to Google Sheets |
+| Module                    | Role                                                                                                                  |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| `src/ical_sync`           | Fetches Airbnb/Booking iCal feeds, creates/updates Google Calendar events, automatically color-coded by property size |
+| `src/booking_intake`      | FastAPI webhook that receives the direct booking form submission and blocks the dates in Calendar                     |
+| `src/cleaning_dispatch`   | Daily job: detects the day's check-outs, sends the right cleaning checklist to the property's WhatsApp group          |
+| `src/financial_reporting` | Computes the management commission and cleaning cost, writes one row per reservation to Google Sheets                 |
 
 ## Quick start
 
@@ -95,14 +95,15 @@ This project starts from a real requirement posted by a 95-property
 property management company. Here's how each requirement is addressed:
 
 **Recommended WhatsApp API and form builder (question asked by the client):**
-- *WhatsApp*: **Meta WhatsApp Cloud API** rather than Twilio at this
+
+- _WhatsApp_: **Meta WhatsApp Cloud API** rather than Twilio at this
   volume — no third-party platform fee on top of Meta's own pricing,
   direct control over message templates, and a free conversation tier
   that's more than enough for internal use (staff dispatch, not
   marketing). Twilio still makes sense if the client already has Twilio
   infrastructure for other needs (SMS, voice) and prefers consolidated
   billing.
-- *Form builder*: **Tally** — free, native webhooks, conditional
+- _Form builder_: **Tally** — free, native webhooks, conditional
   fields (useful for adapting the fields based on property size),
   without Typeform's free-tier response volume limits.
 
@@ -126,14 +127,14 @@ per property size in `templates.py`, tested in
 As a reference point, for a project of this scope (95 properties, 4
 integrations):
 
-| Item | Estimate |
-|---|---|
-| iCal sync + Calendar color coding | 3-4 days |
-| Direct booking form + webhook | 2 days |
-| Automated WhatsApp cleaning dispatch | 3 days |
-| Google Sheets financial reporting | 2 days |
-| Testing, deployment, team training | 2-3 days |
-| **Total** | **~12-14 working days**, fixed price to be discussed based on exact scope |
+| Item                                 | Estimate                                                                  |
+| ------------------------------------ | ------------------------------------------------------------------------- |
+| iCal sync + Calendar color coding    | 3-4 days                                                                  |
+| Direct booking form + webhook        | 2 days                                                                    |
+| Automated WhatsApp cleaning dispatch | 3 days                                                                    |
+| Google Sheets financial reporting    | 2 days                                                                    |
+| Testing, deployment, team training   | 2-3 days                                                                  |
+| **Total**                            | **~12-14 working days**, fixed price to be discussed based on exact scope |
 
 Post-launch support is typically offered as a monthly retainer (fixes,
 template adjustments, onboarding new properties).
@@ -165,7 +166,3 @@ Documented plainly in [`docs/architecture.md`](docs/architecture.md):
 notably, Airbnb/Booking iCal feeds don't expose the booking's rate
 (a platform limitation, not a code limitation) — the pipeline flags
 this explicitly instead of showing a made-up number in the report.
-
-## License
-
-MIT — see [`LICENSE`](LICENSE).
